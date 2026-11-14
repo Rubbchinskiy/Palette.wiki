@@ -1,0 +1,1 @@
+_palette wiki by Rubbchinskiy._
